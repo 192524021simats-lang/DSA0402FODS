@@ -1,0 +1,7 @@
+Average score of each subject:
+Math : 86.0
+Science : 88.75
+English : 81.25
+History : 87.0
+Subject with highest average: Science
+Highest average score: 88.75
