@@ -1,11 +1,14 @@
 import numpy as np
-from pathlib import Path
 
-# Columns: bedrooms, square_feet, sale_price
-csv_path = Path(__file__).with_name("house_data.csv")
-house_data = np.genfromtxt(csv_path, delimiter=",", skip_header=1)
+# Sample house_data array: bedrooms, square_feet, sale_price
+house_data = np.array([
+    [3, 1500, 450000],
+    [5, 2200, 650000],
+    [4, 1900, 550000],
+    [6, 2800, 850000],
+    [5, 2400, 700000]
+])
 
-# Select houses with more than four bedrooms.
 selected_houses = house_data[house_data[:, 0] > 4]
 sale_prices = selected_houses[:, 2]
 
