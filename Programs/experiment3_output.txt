@@ -1,0 +1,2 @@
+Number of houses with more than 4 bedrooms: 3
+Average sale price: Rs. 733333.33
