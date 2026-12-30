@@ -1,0 +1,4 @@
+Subtotal: Rs. 290.00
+Discount: Rs. 29.00
+Tax: Rs. 13.05
+Total cost: Rs. 274.05
