@@ -1,0 +1,2 @@
+Average fuel efficiency: 32.50 MPG
+Percentage improvement from Model 1 to Model 4: 60.00%
